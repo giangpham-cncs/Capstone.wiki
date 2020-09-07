@@ -1,6 +1,6 @@
 Welcome to the Capstone wiki!
 
-## giangpham-cncns
+## giangpham-cncs
 * About the author(s)
 
 # Capstone Design (CCC410)
