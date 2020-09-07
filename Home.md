@@ -1,3 +1,7 @@
 Welcome to the Capstone wiki!
 
-# Capstone Design
+## giangpham-cncns
+* About the author(s)
+
+# Capstone Design (CCC410)
+## Capstone Topic Ideas
