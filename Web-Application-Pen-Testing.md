@@ -1,5 +1,5 @@
 # The Topic
-OS and internet-based applications are the most related to security issues. The risk in the system software, network's vulnerabilities, server security or enhance the security of the organizations. Cybercrime is focused on Confidentiality, Integrity, Availability of the resources which belong to the users, creator.
+OS and internet-based applications are the most related to security issues. The risk in the system software, network's vulnerabilities, server security or enhance the security of the organizations. Cybercrime is focused on Confidentiality, Integrity, Availability of the resources which belong to the users, creators.
 # Overview
 As a student of Cybersecurity major, I have learned, researched, heard, talked, and discussed a lot about security issues in our network or web-based application vulnerabilities. While most services turn online to save our time, that means we put more our information on the internet, where none says it is a safe or secure place. My goals are to reduce the risk of the information leaking, find and stop the action that intends to steal personal information under any circumstances. I think the Web Application Pen Test is a good place to start with. I can hand-on experience and keep moving deeper into the tools and how to monitor any suspected activities.
 # Topic Description
