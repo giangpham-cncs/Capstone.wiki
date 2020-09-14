@@ -1,0 +1,1 @@
+![](file:///C:/Users/giang/Desktop/mindmup.jpg)
