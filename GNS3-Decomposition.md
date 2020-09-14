@@ -23,4 +23,4 @@
 * Emulated the workstation PC that located on the campus that students can access to use the computer
   * Skiff building, Room 100
   * Foster building, Room 202
-  * Joyce building , Room 310
+  * Joyce building, Room 310
