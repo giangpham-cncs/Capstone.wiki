@@ -8,6 +8,10 @@ Welcome to the Capstone wiki!
 * [[Web Application Pen Testing]]
 * [[GNS3]]
 
+## Design Project
+* [[Design Project 1]]
+* [[Design Project 2]]
+
 ## Topic Decomposition
 * [[GNS3 Decomposition]]
 
