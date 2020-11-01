@@ -1,4 +1,4 @@
 ## Milestone and Issues
-* Project 1 Complete
+* [[Project 1 Complete]]
 
 ## Documentation
