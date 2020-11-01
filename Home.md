@@ -11,12 +11,12 @@ Welcome to the Capstone wiki!
 ## Design Project
 * [[Design Project 1]]
 * [[Design Project 2]]
+* [[GNS3 References]]
 
 ## Topic Decomposition
 * [[GNS3 Decomposition]]
 
-## References
-* [[GNS3 References]]
+
 
 ## Concerns and Implications 1
 * [[Economic Concerns and Implications]]
