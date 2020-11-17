@@ -4,4 +4,6 @@ Project 2: build a complicated topology based on the Champlain network. Adding m
 * [Project 2 Complete](https://github.com/giangpham-cncs/Capstone/milestone/2)
 
 ### Documentations
-* [Appliances available for GNS3](https://gns3.com/marketplace/appliances)
+* [[Cisco Router IOS for GNS3]]
+* [[DHCP configuration in GNS3]]
+* [[Static Route in GNS3]]
