@@ -12,3 +12,6 @@
   * R1(dhcp-config)#lease 2
 * configured on the interface as the default gateway for DHCP clients
   * R1(dhcp-config)#default-router 192.168.1.1
+
+### Configure DHCP on Router 2
+* Do the same steps above for Router 2
