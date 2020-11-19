@@ -16,7 +16,9 @@ Welcome to the Capstone wiki!
 ## Topic Decomposition
 * [[GNS3 Decomposition]]
 
-
-
 ## Concerns and Implications 1
 * [[Economic Concerns and Implications]]
+
+## Abstract, Problem and Purpose
+* [[Abstract]]
+* [[Problem and Purpose]]
