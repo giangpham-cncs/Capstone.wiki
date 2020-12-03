@@ -1,4 +1,4 @@
-Project 2: build a complicated topology based on the Champlain network. Adding more servers, computers, routers, etc. and more services such as DHCP, DNS, NAT, PAT, etc.
+Project 2: Build a network with DHCP and use a Static route that helps multiple networks can communicate with each other 
 
 ### Milestone and Issues
 * [Project 2 Complete](https://github.com/giangpham-cncs/Capstone/milestone/2)
