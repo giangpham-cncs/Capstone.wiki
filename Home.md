@@ -22,3 +22,6 @@ Welcome to the Capstone wiki!
 ## Abstract, Problem and Purpose
 * [[Abstract]]
 * [[Problem and Purpose]]
+
+## Background and History
+* [[Background and History]]
