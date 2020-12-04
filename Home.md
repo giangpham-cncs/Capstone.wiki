@@ -32,3 +32,6 @@ Welcome to the Capstone wiki!
 * [[Sprint 2]]
 * [[Sprint 3]]
 * [[Sprint 4]]
+
+## Dependencies
+* [[Dependencies]]
