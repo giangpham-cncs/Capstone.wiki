@@ -5,6 +5,10 @@ GNS3 was created during his vacation at the island between Madagascar and Africa
 
 For the long-term plan, Jeremy and his teams have a plan that removes the GNS3 GUI interface which the users install and use on their desktop. They will focus on web UI which users can open a browser and work on it. Web UI starts available on version 2.2 with read-only at the beginning. 
 
+Traditional means to learn networking...
+Virtualization...
+Emulation...
+
 References:
 * https://davidbombal.com/gns3-core-team-tell-us-history-future-gns3-island/
 * https://rednectar.net/gns3-workbench/a-little-gns3-history/
