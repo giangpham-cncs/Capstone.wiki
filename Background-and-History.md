@@ -5,7 +5,7 @@ GNS3 was created during his vacation at the island between Madagascar and Africa
 
 For the long-term plan, Jeremy and his teams have a plan that removes the GNS3 GUI interface which the users install and use on their desktop. They will focus on web UI which users can open a browser and work on it. Web UI starts available on version 2.2 with read-only at the beginning. 
 
-GNS3 supports both emulated and simulated devices.
+GNS3 supports both emulated and simulated devices:
 
   * Emulation: GNS3 mimics or emulates the hardware of a device and you run actual images on the virtual device. For example, you could copy the Cisco IOS from a real, physical Cisco router and run that on a virtual, emulated Cisco router in GNS3.
 
