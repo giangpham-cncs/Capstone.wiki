@@ -27,6 +27,7 @@ Welcome to the Capstone wiki!
 * [[Background and History]]
 
 # Implementation (CCC412)
+## Weekly Reflection
 ## Design Project
 * [[Sprint 1]]
 * [[Sprint 2]]
