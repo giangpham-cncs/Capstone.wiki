@@ -1,4 +1,6 @@
 ### Week 1 (01/25 - 01/29)
+ * Prepare for the Sprint 1
+ * Present Project Overview
 ### Week 2 (02/01 - 02/05)
 ### Week 3 (02/08 - 02/12)
 ### Week 4 (02/15 - 02/19)
