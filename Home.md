@@ -9,27 +9,29 @@ Welcome to the Capstone wiki!
 * [[GNS3 Decomposition]]
 * [[Economic Concerns and Implications]]
 
-## Capstone Topic Ideas
+### Capstone Topic Ideas
 * [[Web Application Pen Testing]]
 * [[GNS3]]
 
-## Design Project
+### Design Project
 * [[Design Project 1]]
 * [[Design Project 2]]
 * [[GNS3 References]]
 
-## Abstract, Problem and Purpose
+### Abstract, Problem and Purpose
 * [[Abstract]]
 * [[Problem and Purpose]]
 
 
 # Implementation (CCC412)
-## Weekly Reflection
-## Design Project
+
+* [[Weekly Reflection]]
+* [[Dependencies]]
+
+### Design Project
 * [[Sprint 1]]
 * [[Sprint 2]]
 * [[Sprint 3]]
 * [[Sprint 4]]
 
-## Dependencies
-* [[Dependencies]]
+
