@@ -4,3 +4,4 @@ IPSEC/VLAN in GNS3 - Create Champlain Public and Private network connect to UVM 
 * [Sprint 1](https://github.com/giangpham-cncs/Capstone/milestone/3)
 
 ### Documentation
+* [Sprint 1 Deliverable, Objectives, Tasks](https://github.com/giangpham-cncs/Capstone/issues/19)
