@@ -4,6 +4,11 @@ Welcome to the Capstone wiki!
 * [[About the author(s)]]
 
 # Capstone Design (CCC410)
+
+* [[Background and History]]
+* [[GNS3 Decomposition]]
+* [[Economic Concerns and Implications]]
+
 ## Capstone Topic Ideas
 * [[Web Application Pen Testing]]
 * [[GNS3]]
@@ -13,18 +18,10 @@ Welcome to the Capstone wiki!
 * [[Design Project 2]]
 * [[GNS3 References]]
 
-## Topic Decomposition
-* [[GNS3 Decomposition]]
-
-## Concerns and Implications 1
-* [[Economic Concerns and Implications]]
-
 ## Abstract, Problem and Purpose
 * [[Abstract]]
 * [[Problem and Purpose]]
 
-## Background and History
-* [[Background and History]]
 
 # Implementation (CCC412)
 ## Weekly Reflection
