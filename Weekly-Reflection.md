@@ -11,6 +11,12 @@
 * Next week, start the configuration on both networks and run the testing on 1 environment (another environment prepare for Demo)
 
 ### Week 3 (02/08 - 02/12)
+* This week, I started to configure IPSEC/VPN on GNS3 and test some Cisco images, and read some technical documents for the IP route and IPSEC
+  * https://yaser-rahmati.gitbook.io/gns3/lab-3-configure-static-route-in-gns3
+  * https://protechgurus.com/how-to-use-vpcs-in-gns3/
+* I also find the Router 2691 work well on GNS3 Web GUI, and I also spend time completing the first topology
+* Next week, I start to build the second topology and prepare for the Demo
+
 ### Week 4 (02/15 - 02/19)
 ### Week 5 (02/22 - 02/26)
 ### Week 6 (03/01 - 03/05)
