@@ -10,3 +10,5 @@ For the first Sprint, I create an IPSEC/VLAN topology in GNS3 Web GUI by using C
 * [Understanding IPSEC/VPN](https://www.cloudflare.com/learning/network-layer/what-is-ipsec/)
 * [Understanding how to configure IPSEC/VPN on Packet Tracer](https://github.com/giangpham-cncs/Capstone/issues/20)
 * [Understand how to configure site-to-site IPSEC/VPN on GNS3](https://github.com/giangpham-cncs/Capstone/issues/21)
+* [GNS3 Static Route](https://yaser-rahmati.gitbook.io/gns3/lab-3-configure-static-route-in-gns3)
+* [GNS3 VPCS Configuration](https://protechgurus.com/how-to-use-vpcs-in-gns3/)
