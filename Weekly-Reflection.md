@@ -20,6 +20,7 @@
 ### Week 4 (02/15 - 02/19)
 * Answer to the question: Who I am going to provide my research and completed work to at the end of the semester? I will send all my work to Adam Goldstein.
 * I start working on the second topology by using different Cisco images
+* Problem with the Cisco Router: after I closed the windows and disconnect GNS3 VM, the routers are lost their configuration
 * Next week, wrap up and prepare for the Sprint 1 Demo
 ### Week 5 (02/22 - 02/26)
 ### Week 6 (03/01 - 03/05)
