@@ -6,6 +6,7 @@ For the first Sprint, I create an IPSEC/VLAN topology in GNS3 Web GUI by using C
 * [Sprint 1](https://github.com/giangpham-cncs/Capstone/milestone/3)
 
 ### Documentation
+* [IPSEC/VPN Instruction]
 * [IPSEC/VPN Overview](https://www.juniper.net/documentation/en_US/junos/topics/topic-map/security-ipsec-vpn-overview.html)
 * [Understanding IPSEC/VPN](https://www.cloudflare.com/learning/network-layer/what-is-ipsec/)
 * [Understanding how to configure IPSEC/VPN on Packet Tracer](https://github.com/giangpham-cncs/Capstone/issues/20)
