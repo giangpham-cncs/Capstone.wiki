@@ -23,13 +23,15 @@
 * Problem with the Cisco Router: after I closed the windows and disconnect GNS3 VM, the routers are lost their configuration. It happened on Router 2691 and 1700
 * Next week, wrap up and prepare for the Sprint 1 Demo
 ### Week 5 (02/22 - 02/26)
+* Find the documentation about SNMP configuration on Packet Tracer
+* Find the documentation about SNMP configuration on GNS3
 ### Week 6 (03/01 - 03/05)
-### Week 7
-### Week 8
-### Week 9
-### Week 10
-### Week 11
-### Week 12
-### Week 13
-### Week 14
-### Week 15
+### Week 7 (03/08 - 03/12)
+### Week 8 (03/15 - 03/19)
+### Week 9 (03/22 - 03/26)
+### Week 10 (03/29 - 04/02)
+### Week 11 (04/05 - 04/09)
+### Week 12 (04/12 - 04/16)
+### Week 13 (04/19 - 04/23)
+### Week 14 (04/26 - 05/30)
+### Week 15 (05/03 - 05/07)
