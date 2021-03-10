@@ -5,3 +5,7 @@
 * [Sprint 2](https://github.com/giangpham-cncs/Capstone/milestone/4)
 
 ### Documentation
+* [Cisco - SNMP Configuration](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html)
+* [Cisco - Configuring SNMP](https://courses.cs.ut.ee/MTAT.08.004/2018_spring/uploads/Main/Configuring%20SNMP.pdf)
+* [GNS3 SNMP template](https://www.gns3.com/marketplace/labs/snmp)
+* [SNMP Lab on GNS3](https://www.gullynetworkers.com/2019/04/snmp-lab-on-gns3.html)
