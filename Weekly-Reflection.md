@@ -25,6 +25,7 @@
 ### Week 5 (02/22 - 02/26)
 * Find the documentation about SNMP configuration on Packet Tracer
 * Find the documentation about SNMP configuration on GNS3
+* Build the SNMP documentation to help walk through the lab
 ### Week 6 (03/01 - 03/05)
 * Read through the documentation to understand what SNMP is and how it works
 * Find and import any Cisco images to GNS3
