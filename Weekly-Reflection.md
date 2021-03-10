@@ -26,6 +26,11 @@
 * Find the documentation about SNMP configuration on Packet Tracer
 * Find the documentation about SNMP configuration on GNS3
 ### Week 6 (03/01 - 03/05)
+* Read through the documentation to understand what SNMP is and how it works
+* Find and import any Cisco images to GNS3
+* Test images to make sure it works before the first SNMP configuration
+* Create tasks and issues on the Wiki
+* First topology complete on this week
 ### Week 7 (03/08 - 03/12)
 ### Week 8 (03/15 - 03/19)
 ### Week 9 (03/22 - 03/26)
