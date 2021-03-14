@@ -37,6 +37,7 @@
 * Build the second topology for Demo
 * Try to upload Sprint 1 and Sprint 2 to Github (still working on it)
 * Organize and move all works from GNS3 Desktop version to GNS3 Web GUI
+* Finishing the SNMP documentation to help walk through
 ### Week 8 (03/15 - 03/19)
 ### Week 9 (03/22 - 03/26)
 ### Week 10 (03/29 - 04/02)
