@@ -33,6 +33,10 @@
 * Create tasks and issues on the Wiki
 * First topology complete on this week
 ### Week 7 (03/08 - 03/12)
+* Finish the first topology
+* Build the second topology for Demo
+* Try to upload Sprint 1 and Sprint 2 to Github (still working on it)
+* Organize and move all works from GNS3 Desktop version to GNS3 Web GUI
 ### Week 8 (03/15 - 03/19)
 ### Week 9 (03/22 - 03/26)
 ### Week 10 (03/29 - 04/02)
