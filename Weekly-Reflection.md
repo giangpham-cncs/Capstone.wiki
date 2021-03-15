@@ -27,9 +27,9 @@
 * Find the documentation about SNMP configuration on GNS3
 * Build the SNMP documentation to help walk through the lab
 ### Week 6 (03/01 - 03/05)
-* Read through the documentation to understand what SNMP is and how it works
+* Read through the documentation to understand what Static route is and how it works
 * Find and import any Cisco images to GNS3
-* Test images to make sure it works before the first SNMP configuration
+* Test images to make sure it works before the first Static route configuration
 * Create tasks and issues on the Wiki
 * First topology complete on this week
 ### Week 7 (03/08 - 03/12)
@@ -37,7 +37,7 @@
 * Build the second topology for Demo
 * Try to upload Sprint 1 and Sprint 2 to Github (still working on it)
 * Organize and move all works from GNS3 Desktop version to GNS3 Web GUI
-* Finishing the SNMP documentation to help walk through
+* Finishing the Static route documentation to help walkthrough
 ### Week 8 (03/15 - 03/19)
 ### Week 9 (03/22 - 03/26)
 ### Week 10 (03/29 - 04/02)
