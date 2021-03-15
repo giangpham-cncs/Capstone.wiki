@@ -11,3 +11,4 @@
 * [Cisco - Configuring SNMP](https://courses.cs.ut.ee/MTAT.08.004/2018_spring/uploads/Main/Configuring%20SNMP.pdf)
 * [GNS3 SNMP template](https://www.gns3.com/marketplace/labs/snmp)
 * [SNMP Lab on GNS3](https://www.gullynetworkers.com/2019/04/snmp-lab-on-gns3.html)
+* [Install loopback adaptor](https://htopskills.com/blog/how-to-install-a-loopback-adapter-in-windows-10/)
