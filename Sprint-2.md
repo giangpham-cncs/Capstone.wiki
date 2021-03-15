@@ -1,14 +1,13 @@
-* Simple Network Management Protocols (SNMP) - collecting and organizing information about managed devices on IP networks. It also can modify that information to change device behavior. SNMP is an application layer protocol that provides a message format for communication between what are termed managers and agents.
-* SNMP in GNS3 - Setup a basic network that included SNMP management station, PCs, Server, Switch, Router 
+* Static routing is a type of network routing technique. Static routing is not a routing protocol; instead, it is the manual configuration and selection of a network route.
+* For this lab, I configure a static route with 3 routers, 3 switches and 3 VPCs
 
 ### Milestone and Issues
 * [Sprint 2](https://github.com/giangpham-cncs/Capstone/milestone/4)
 
 ### Documentation
-* SNMP Instruction
-* [SNMP Overview](https://www.manageengine.com/network-monitoring/what-is-snmp.html)
-* [Cisco - SNMP Configuration](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-16/snmp-xe-16-book/nm-snmp-cfg-snmp-support.html)
-* [Cisco - Configuring SNMP](https://courses.cs.ut.ee/MTAT.08.004/2018_spring/uploads/Main/Configuring%20SNMP.pdf)
-* [GNS3 SNMP template](https://www.gns3.com/marketplace/labs/snmp)
-* [SNMP Lab on GNS3](https://www.gullynetworkers.com/2019/04/snmp-lab-on-gns3.html)
-* [Install loopback adaptor](https://htopskills.com/blog/how-to-install-a-loopback-adapter-in-windows-10/)
+* Static Route Instruction
+* [Static Route Overview](https://www.techopedia.com/definition/26161/static-routing)
+* [Cisco - Static Route Configuration](https://www.ccnablog.com/static-routing/)
+* [Cisco - Configuring Staic Route](https://www.computernetworkingnotes.com/ccna-study-guide/static-routing-configuration-guide-with-examples.html)
+* [Static Routing Lab](https://www.gullynetworkers.com/2019/05/static-routing-lab-on-gns3.html)
+* [Static Route Lab on GNS3](https://yaser-rahmati.gitbook.io/gns3/lab-3-configure-static-route-in-gns3)
