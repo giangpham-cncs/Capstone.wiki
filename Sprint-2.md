@@ -1,3 +1,5 @@
+### Task and Objective
+
 * Static routing is a type of network routing technique. Static routing is not a routing protocol; instead, it is the manual configuration and selection of a network route.
 * For this lab, I configure a static route with 3 routers, 3 switches, and 6 VPCs. An additional task is a live record with deploy and configures new network
 
