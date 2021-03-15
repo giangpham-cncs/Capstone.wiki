@@ -5,7 +5,7 @@
 * [Sprint 2](https://github.com/giangpham-cncs/Capstone/milestone/4)
 
 ### Documentation
-* Static Route Instruction
+* [Static Route Instruction]
 * [Static Route Overview](https://www.techopedia.com/definition/26161/static-routing)
 * [Cisco - Static Route Configuration](https://www.ccnablog.com/static-routing/)
 * [Cisco - Configuring Staic Route](https://www.computernetworkingnotes.com/ccna-study-guide/static-routing-configuration-guide-with-examples.html)
