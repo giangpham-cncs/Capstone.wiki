@@ -43,6 +43,7 @@
 * Recording Sprint 2 Static Route Demo and submit
 * Recording Sprint 2 Objective Demo and submit
 * Figure out how to upload the GNS3 project to Github
+* Complete work and any issues/milestone for submission
 ### Week 9 (03/22 - 03/26)
 ### Week 10 (03/29 - 04/02)
 ### Week 11 (04/05 - 04/09)
