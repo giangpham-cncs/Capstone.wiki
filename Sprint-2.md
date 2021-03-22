@@ -12,5 +12,4 @@
 * [Static Route Intro](https://www.omnisecu.com/cisco-certified-network-associate-ccna/introduction-to-static-routes-and-default-routes.php)
 * [Static Route Overview](https://www.techopedia.com/definition/26161/static-routing)
 * [Cisco - Static Route Configuration](https://www.ccnablog.com/static-routing/)
-* [Cisco - Configuring Staic Route](https://www.computernetworkingnotes.com/ccna-study-guide/static-routing-configuration-guide-with-examples.html)
 * [Static Route Lab on GNS3](https://yaser-rahmati.gitbook.io/gns3/lab-3-configure-static-route-in-gns3)
