@@ -45,8 +45,16 @@
 * Figure out how to upload the GNS3 project to Github
 * Complete work and any issues/milestone for submission
 ### Week 9 (03/22 - 03/26)
+* Understanding how to configure IPv6 on Packet Tracer
+* Find the document on how to configure IPv6 on GNS3
+* Import and test images to make sure it works on GNS3 before implement
 ### Week 10 (03/29 - 04/02)
+* Create the documentation about how to configure IPv6 on GNS3
+* Create tasks and issues in the Wiki
+* Build the first topology for testing
 ### Week 11 (04/05 - 04/09)
+* Build the second topology for recording and submitting
+*
 ### Week 12 (04/12 - 04/16)
 ### Week 13 (04/19 - 04/23)
 ### Week 14 (04/26 - 05/30)
