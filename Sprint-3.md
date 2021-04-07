@@ -1,5 +1,6 @@
 ### Task and Objective
-* IPv6 in GNS3 - Setup 2 networks called Champlain network and Middlebury network, they are connected through ISP. Configure IPv6 on each network make sure they can communicate with each other
+* This lab helps better understand the way IPv6 addresses are assigned to the IPv6 nodes using awesome method of general-prefix, which is great tool to know about because sometimes prefixes change and it would be a painful experience to manually retype all IPv6 addresses on the devices in the network even of a small company. 
+* IPv6 in GNS3 - An office has a router, some switches with some computer, and connect to the ISP Router
 
 ### Milestone and Issues
 * [Sprint 3](https://github.com/giangpham-cncs/Capstone/milestone/5)
