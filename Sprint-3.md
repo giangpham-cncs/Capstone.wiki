@@ -1,11 +1,11 @@
-### Task and Objective
-* This lab helps better understand the way IPv6 addresses are assigned to the IPv6 nodes using awesome method of general-prefix, which is great tool to know about because sometimes prefixes change and it would be a painful experience to manually retype all IPv6 addresses on the devices in the network even of a small company. 
+### Tasks and Objectives
+* This lab helps better understand the way IPv6 addresses are assigned to the IPv6 nodes using an awesome method of general-prefix, which is a great tool to know about because sometimes prefixes change and it would be a painful experience to manually retype all IPv6 addresses on the devices in the network even of a small company. 
 * IPv6 in GNS3 - An office has a router, some switches with some computer, and connect to the ISP Router
 
 ### Milestone and Issues
 * [Sprint 3](https://github.com/giangpham-cncs/Capstone/milestone/5)
 
-### Documentation
+### Documentations
 * [[Lab - IPv6 on GNS3]]
 * [Understanding IPv6](https://www.networkworld.com/article/3254575/what-is-ipv6-and-why-aren-t-we-there-yet.html)
 * [IPv6 Configuration on Cisco Packet Tracer](https://ipcisco.com/lesson/ipv6-configuration-on-cisco-packet-tracer/)
