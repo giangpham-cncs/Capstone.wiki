@@ -54,7 +54,7 @@
 * Build the first topology for testing
 ### Week 11 (04/05 - 04/09)
 * Build the second topology for recording and submitting
-*
+* Wrap up work and prepare for the live demo
 ### Week 12 (04/12 - 04/16)
 ### Week 13 (04/19 - 04/23)
 ### Week 14 (04/26 - 05/30)
