@@ -6,7 +6,7 @@
 * [Sprint 3](https://github.com/giangpham-cncs/Capstone/milestone/5)
 
 ### Documentations
-* [[Lab - IPv6 on GNS3]]
+* [[Instruction - IPv6 on GNS3]]
 * [Understanding IPv6](https://www.networkworld.com/article/3254575/what-is-ipv6-and-why-aren-t-we-there-yet.html)
 * [IPv6 Configuration on Cisco Packet Tracer](https://ipcisco.com/lesson/ipv6-configuration-on-cisco-packet-tracer/)
 * [IPv6 Lab 1 on GNS3](https://www.gns3.com/marketplace/labs/ipv6-lab-1-deployment-ccnp-level)
