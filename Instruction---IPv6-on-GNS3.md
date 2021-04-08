@@ -46,7 +46,7 @@ address
 ## Step 7 - Configure IPv6 RIP so that routers are broadcast
    1. On all 3 routers, and each interface using IPv6, enable RIP with process number
       * From config mode: interface fa0/e0
-      * # ipv6 rip processX enable (X can be any number but "1" is common)
+      * ipv6 rip processX enable (X can be any number but "1" is common)
    2. Exit config mode, and run the command "show ipv6 route" to see all networks
    3. From Champlain host, ping to Middlebury host for testing
 
