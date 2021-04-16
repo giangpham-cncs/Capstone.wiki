@@ -33,7 +33,7 @@ address
       * From config mode: ipv6 unicast-routing
    2. Assign an IP address to Fa0 using the "eui" shortcut and make sure interface is not shut down
       * From config mode: interface fa0
-      * ipv6 address [vtel_ipv6_prefix]
+      * ipv6 address [vtel_ipv6_prefix] eui-64
       * no shut
 
 ## Step 6 - Configure Champlain router and Middlebury router ISP interface to get IPv6 address
