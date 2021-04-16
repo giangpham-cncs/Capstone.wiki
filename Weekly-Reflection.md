@@ -56,6 +56,7 @@
 * Build the second topology for recording and submitting
 * Wrap up work and prepare for the live demo
 ### Week 12 (04/12 - 04/16)
+* Find the documentation and understand how it works
 ### Week 13 (04/19 - 04/23)
 ### Week 14 (04/26 - 05/30)
 ### Week 15 (05/03 - 05/07)
