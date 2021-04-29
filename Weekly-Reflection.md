@@ -57,6 +57,14 @@
 * Wrap up work and prepare for the live demo
 ### Week 12 (04/12 - 04/16)
 * Find the documentation and understand how it works
+* Find and import any Cisco images to GNS3
 ### Week 13 (04/19 - 04/23)
+* Test images to make sure it works before the first configuration
+* Create tasks and issues on the Wiki
+* First topology complete on this week
 ### Week 14 (04/26 - 05/30)
+* Build the instruction to help to work through the lab
+* Build the second topology for demo
 ### Week 15 (05/03 - 05/07)
+* Wrap up works and prepare for record
+* Organize all materials and informations
