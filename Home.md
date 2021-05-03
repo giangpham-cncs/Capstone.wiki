@@ -15,7 +15,7 @@ Welcome to the Capstone wiki!
 
 ### Design Project
 * [Design Project 1 - GNS3 Configuration](https://github.com/giangpham-cncs/Capstone/wiki/Design-Project-1)
-* [[Design Project 2 - DHCP and Static Route]]
+* [Design Project 2 - DHCP and Static Route](https://github.com/giangpham-cncs/Capstone/wiki/Design-Project-2)
 * [[GNS3 References]]
 
 ### Abstract, Problem and Purpose
