@@ -29,9 +29,9 @@ Welcome to the Capstone wiki!
 * [[Dependencies]]
 
 ### Design Project
-* [[Sprint 1 - IPSEC/VLAN]]
-* [[Sprint 2 - Static Route]]
-* [[Sprint 3 - IPv6]]
-* [[Sprint 4 - BGP]]
+* [Sprint 1 - IPSEC/VLAN](https://github.com/giangpham-cncs/Capstone/wiki/Sprint-1)
+* [Sprint 2 - Static Route](https://github.com/giangpham-cncs/Capstone/wiki/Sprint-2)
+* [Sprint 3 - IPv6](https://github.com/giangpham-cncs/Capstone/wiki/Sprint-3)
+* [Sprint 4 - BGP](https://github.com/giangpham-cncs/Capstone/wiki/Sprint-4)
 
 
