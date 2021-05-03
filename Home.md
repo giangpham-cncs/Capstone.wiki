@@ -14,8 +14,8 @@ Welcome to the Capstone wiki!
 * [[GNS3]]
 
 ### Design Project
-* [[Design Project 1]]
-* [[Design Project 2]]
+* [[Design Project 1 - GNS3 Configuration]]
+* [[Design Project 2 - DHCP and Static Route]]
 * [[GNS3 References]]
 
 ### Abstract, Problem and Purpose
