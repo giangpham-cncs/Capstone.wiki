@@ -1,6 +1,7 @@
 * Welcome to the Senior Capstone Project!
 * With GNS3, you can simulate a network system, therefore, you are able to design, test, troubleshoot, and exploit the virtual network by using Cisco images and other vendors for the purpose of practice for the exam like CCNA, CCNP. This capstone project will use GNS3 templates and some specific images downloaded from Cisco to create a list of 4 interesting labs that others are able to access for practice.
 * Labs can be download for practice at: https://github.com/giangpham-cncs/GNS3
+* Cisco IOS can be download at: https://github.com/giangpham-cncs/Capstone
 
 ## giangpham-cncs
 * [[About the author(s)]]
